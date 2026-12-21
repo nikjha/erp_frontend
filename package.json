@@ -20,7 +20,7 @@
     "axios": "^1.19.0",
     "date-fns": "^4.4.0",
     "notistack": "^3.0.2",
-    "papaparse": "^5.5.4",
+    "papaparse": "^5.7.1",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
     "react-router-dom": "^7.18.2",
